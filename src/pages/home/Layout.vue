@@ -7,6 +7,14 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu'
 
+import { computed } from 'vue'
+import { useRoute } from 'vue-router'
+
+const route = useRoute()
+
+const isActive = computed(() => {
+  return route.path === '/obras'
+})
 </script>
 
 <template>
@@ -27,14 +35,11 @@ import {
               <DropdownMenuTrigger class="p-1 hover:font-bold" active-class="bg-rojo-estampa text-black font-bold">Galería</DropdownMenuTrigger>
               <DropdownMenuContent class="bg-stone-900 text-rojo-estampa rounded-none">
                 <!-- METER CLASES CONDICIONALES DE LA CLASE VUE-WEB 8, CREAR VARIABLE PARA PAGINA ACTUAL? -->
-                <RouterLink to="/galeria/artesplasticas"  active-class="font-bold bg-rojo-estampa">
-                  <DropdownMenuItem>Artes Plásticas</DropdownMenuItem>
+                <RouterLink to="/galeria/obras"  active-class="font-bold bg-rojo-estampa">
+                  <DropdownMenuItem>Obras</DropdownMenuItem>
                 </RouterLink>
-                <RouterLink to="/galeria/musica" active-class="font-bold">
-                  <DropdownMenuItem class="focus:bg-stone-900 focus:text-rojo-estampa focus:font-bold">Música</DropdownMenuItem>
-                </RouterLink>
-                <RouterLink to="/galeria/literatura" active-class="font-bold">
-                  <DropdownMenuItem></DropdownMenuItem>
+                <RouterLink to="/galeria/articulos" active-class="font-bold">
+                  <DropdownMenuItem class="focus:bg-stone-900 focus:text-rojo-estampa focus:font-bold">Artículos</DropdownMenuItem>
                 </RouterLink>
               </DropdownMenuContent>
             </DropdownMenu>

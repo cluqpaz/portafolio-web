@@ -1,8 +1,8 @@
 import Contacto from "@/pages/Contacto.vue";
 import ArtesPlast from "@/pages/galeria/ArtesPlast.vue";
+import Articulos from "@/pages/galeria/Articulos.vue";
 import Galeria from "@/pages/galeria/Galeria.vue";
-import Literatura from "@/pages/galeria/Literatura.vue";
-import Musica from "@/pages/galeria/Musica.vue";
+import PagObra from "@/pages/galeria/PagObra.vue";
 import Home from "@/pages/home/Home.vue";
 import Layout from "@/pages/home/Layout.vue";
 import Manifiesto from "@/pages/Manifiesto.vue";
@@ -29,25 +29,25 @@ export const router = createRouter({
       component: Layout,
       children: [
         {
-          path: '',
-          name: 'galeria',
-          component: Galeria
+          path: 'obras',
+          children: [
+            {
+              path: '',
+              name: 'obras',
+              component: ArtesPlast
+            },
+            {
+              path:':id',
+              name: 'paginaobra',
+              component: PagObra
+            }
+          ]
         },
         {
-          path: 'artesplasticas',
-          name: 'artesplas',
-          component: ArtesPlast
+          path: 'articulos',
+          name: 'articulos',
+          component: Articulos
         },
-        {
-          path: 'literatura',
-          name: 'literatura',
-          component: Literatura
-        },
-        {
-          path: 'musica',
-          name: 'musica',
-          component: Musica
-        }
       ]
     },
     {

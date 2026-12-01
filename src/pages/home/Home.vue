@@ -3,7 +3,7 @@
 </script>
 
 <template> 
-  <div class=" w-full flex flex-col items-center justify-center text-white text-xl lg:text-2xl font-work-sans-regular transition-all">
+  <div class="w-full flex flex-col items-center justify-center text-white text-xl lg:text-2xl font-work-sans-regular transition-all">
 
     <div class="w-full md:min-h-[500px] bg-rojo-estampa text-black flex justify-center py-20">
         <div class="max-w-[80%] md:max-w-200 lg:max-w-300">
@@ -47,8 +47,10 @@
     </div>
 
     <div class="w-full bg-[url(/imagenes/contenedor.jpg)] bg-center flex flex-col justify-center py-20">
-          <h2 class="text-center text-2xl">Somos la Estampa Roja, y esto acaba de empezar.</h2>
-          <img class="w-[300px] md:w-[350px] self-center m-5" src="/logos/logo estampa roja color.jpg"/> 
+          <img class="w-[300px] md:w-[350px] self-center m-5" src="/logos/logo estampa roja color.png"/> 
+          <h2 class="text-center text-2xl">Lee nuestro manifiesto.</h2>
+          <h2 class="text-center text-2xl">¡Síguenos en redes!</h2>
+          <h2 class="text-center text-2xl">¡Contáctanos!</h2>
     </div>
       
     </div>

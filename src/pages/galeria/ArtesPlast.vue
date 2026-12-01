@@ -1,24 +1,29 @@
-<script lang="ts">
+<script setup lang="ts">
 import { ref } from 'vue';
 import { ListaObras, type tipoObra } from './dataObras';
+import { useRouter } from 'vue-router';
 
+const router = useRouter()
 const listadeObras = ref<tipoObra[]>(ListaObras)
 
 </script>
 
 <template>
-    <div class="flex flex-wrap items-center p-4 gap-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 p-4 gap-4">
         <div
-        class= "p-4 flex flex-col items-center gap-4 border border-black shadow-2xl"
+        class= "p-4 flex flex-col items-center gap-4 bg- border border-black"
+        v-for="obra in listadeObras"
+        key="obra"
+        @click="router.push(`/galeria/obras/${obra.id}`)"
         >
             <img 
-            src="/public/imagenes/vaga_general_bn.jpg"
-            class="max-h-100 max-w-150"
+            :src="`/public/obras/${obra.imagen}`"
+            class="w-full aspect-16/9 object-cover"
             />
-            <div class=" max-w-150 flex flex-col justify-center text-center">
-                <h1 class="text-3xl font-work-sans-bold">Vaga general BN</h1>
-                <p class="text-xl font-bebas-neue">
-                    <span class=" hover:text-red-600">ARTES VISUALES</span> | 02/11/2026
+            <div class="max-w-150 flex flex-col text-center gap-1">
+                <h1 class="text-3xl font-bebas-neue">{{obra.titulo}}</h1>
+                <p class="text-xl font-worñ-sans-thin text-gray-500">
+                    <span>{{ obra.etiqueta }}</span> | {{obra.fecha}}
                 </p>
             </div>
         </div>
