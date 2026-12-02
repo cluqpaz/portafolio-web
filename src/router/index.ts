@@ -2,7 +2,7 @@ import Contacto from "@/pages/Contacto.vue";
 import ArtesPlast from "@/pages/galeria/ArtesPlast.vue";
 import Articulos from "@/pages/galeria/Articulos.vue";
 import Galeria from "@/pages/galeria/Galeria.vue";
-import PagArticulo from "@/pages/galeria/pagArticulo.vue";
+import PagArticulo from "@/pages/galeria/PagArticulo.vue";
 import PagObra from "@/pages/galeria/PagObra.vue";
 import Home from "@/pages/home/Home.vue";
 import Layout from "@/pages/home/Layout.vue";

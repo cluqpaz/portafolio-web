@@ -26,7 +26,7 @@ const router = useRouter()
         </div>
         <div class="flex gap-4 text-rojo-estampa font-work-sans-regular">
             <RouterLink to="/" class="p-1 hover:font-bold" active-class="bg-rojo-estampa text-black font-bold">
-              Inicio
+              ¿Quiénes somos?
             </RouterLink>
 
             <DropdownMenu>

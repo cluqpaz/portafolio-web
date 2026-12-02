@@ -27,7 +27,7 @@
                 <p>¿Cómo enfocar nuestro trabajo para atender a estos objetivos? Estudiando la ideología revolucionaria, guiándonos por nuestros principios, poniendo en práctica métodos de trabajo amplios, democráticos y combativos, tomando las decisiones en asamblea mediante votación simple y entendiendo el debate como el camino más directo hacia la toma de decisiones y la acción. Sólo así podremos poner el arte a disposición de la clase trabajadora y alejarlo de su concepción como propaganda burguesa y de mercancía especulativa.</p>
                 <p class="text-2xl lg:text-3xl text-center font-bold ">¡Convirtamos el arte en una potente arma revolucionaria!</p>
             </div>
-            <img class="h-35 md:h-45 my-6 align-self-center" src="/logos/logo estampa roja negro.png"/>
+            <img class="h-35 md:h-45 my-6 align-self-center" src="/logos/logo estampa roja color.png"/>
 
         </div>
 
