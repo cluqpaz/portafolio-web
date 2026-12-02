@@ -7,14 +7,9 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu'
 
-import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 
 const route = useRoute()
-
-const isActive = computed(() => {
-  return route.path === '/obras'
-})
 </script>
 
 <template>
@@ -29,17 +24,26 @@ const isActive = computed(() => {
           </h1>
         </div>
         <div class="flex gap-4 text-rojo-estampa font-work-sans-regular">
-            <RouterLink to="/" class="p-1 hover:font-bold" active-class="bg-rojo-estampa text-black font-bold">Inicio</RouterLink>
+            <RouterLink to="/" class="p-1 hover:font-bold" active-class="bg-rojo-estampa text-black font-bold">
+              Inicio
+            </RouterLink>
 
             <DropdownMenu >
-              <DropdownMenuTrigger class="p-1 hover:font-bold" active-class="bg-rojo-estampa text-black font-bold">Galería</DropdownMenuTrigger>
+              <DropdownMenuTrigger :class="['p-1', route.path.startsWith('/galeria') ? 'bg-rojo-estampa text-black font-bold' : 'hover:font-bold']">
+              Galería
+              </DropdownMenuTrigger>
+
               <DropdownMenuContent class="bg-stone-900 text-rojo-estampa rounded-none">
-                <!-- METER CLASES CONDICIONALES DE LA CLASE VUE-WEB 8, CREAR VARIABLE PARA PAGINA ACTUAL? -->
-                <RouterLink to="/galeria/obras"  active-class="font-bold bg-rojo-estampa">
-                  <DropdownMenuItem>Obras</DropdownMenuItem>
+                <RouterLink to="/galeria/obras">
+                  <DropdownMenuItem :class="['rounded-none', route.path==='/galeria/obras' ? 'bg-rojo-estampa text-black font-bold focus:bg-rojo-estampa' : 'focus:font-bold focus:bg-stone-900 focus:text-rojo-estampa']">
+                    Obras
+                  </DropdownMenuItem>
                 </RouterLink>
-                <RouterLink to="/galeria/articulos" active-class="font-bold">
-                  <DropdownMenuItem class="focus:bg-stone-900 focus:text-rojo-estampa focus:font-bold">Artículos</DropdownMenuItem>
+
+                <RouterLink to="/galeria/articulos">
+                  <DropdownMenuItem :class="['rounded-none', route.path==='/galeria/articulos' ? 'bg-rojo-estampa text-black font-bold focus:bg-rojo-estampa' : 'focus:font-bold focus:bg-stone-900 focus:text-rojo-estampa']">
+                    Artículos
+                  </DropdownMenuItem>
                 </RouterLink>
               </DropdownMenuContent>
             </DropdownMenu>
