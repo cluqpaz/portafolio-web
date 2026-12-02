@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { RouterView } from 'vue-router';
+import { RouterView, useRouter } from 'vue-router';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -10,6 +10,7 @@ import {
 import { useRoute } from 'vue-router'
 
 const route = useRoute()
+const router = useRouter()
 </script>
 
 <template>
@@ -28,23 +29,22 @@ const route = useRoute()
               Inicio
             </RouterLink>
 
-            <DropdownMenu >
-              <DropdownMenuTrigger :class="['p-1', route.path.startsWith('/galeria') ? 'bg-rojo-estampa text-black font-bold' : 'hover:font-bold']">
+            <DropdownMenu>
+              <DropdownMenuTrigger :class="['p-1 cursor-pointer', route.path.startsWith('/galeria') ? 'bg-rojo-estampa text-black font-bold' : 'hover:font-bold']">
               Galería
               </DropdownMenuTrigger>
 
               <DropdownMenuContent class="bg-stone-900 text-rojo-estampa rounded-none">
-                <RouterLink to="/galeria/obras">
-                  <DropdownMenuItem :class="['rounded-none', route.path==='/galeria/obras' ? 'bg-rojo-estampa text-black font-bold focus:bg-rojo-estampa' : 'focus:font-bold focus:bg-stone-900 focus:text-rojo-estampa']">
-                    Obras
-                  </DropdownMenuItem>
-                </RouterLink>
-
-                <RouterLink to="/galeria/articulos">
-                  <DropdownMenuItem :class="['rounded-none', route.path==='/galeria/articulos' ? 'bg-rojo-estampa text-black font-bold focus:bg-rojo-estampa' : 'focus:font-bold focus:bg-stone-900 focus:text-rojo-estampa']">
-                    Artículos
-                  </DropdownMenuItem>
-                </RouterLink>
+                <DropdownMenuItem 
+                :class="['rounded-none cursor-pointer', route.path==='/galeria/obras' ? 'bg-rojo-estampa text-black font-bold focus:bg-rojo-estampa' : 'focus:font-bold focus:bg-stone-900 focus:text-rojo-estampa']"
+                @click="router.push('/galeria/obras')">
+                  Obras
+                </DropdownMenuItem>
+                <DropdownMenuItem 
+                :class="['rounded-none cursor-pointer', route.path==='/galeria/articulos' ? 'bg-rojo-estampa text-black font-bold focus:bg-rojo-estampa' : 'focus:font-bold focus:bg-stone-900 focus:text-rojo-estampa']"
+                @click="router.push('/galeria/articulos')">
+                  Artículos
+                </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
 
