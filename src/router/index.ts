@@ -2,6 +2,7 @@ import Contacto from "@/pages/Contacto.vue";
 import ArtesPlast from "@/pages/galeria/ArtesPlast.vue";
 import Articulos from "@/pages/galeria/Articulos.vue";
 import Galeria from "@/pages/galeria/Galeria.vue";
+import PagArticulo from "@/pages/galeria/pagArticulo.vue";
 import PagObra from "@/pages/galeria/PagObra.vue";
 import Home from "@/pages/home/Home.vue";
 import Layout from "@/pages/home/Layout.vue";
@@ -45,8 +46,18 @@ export const router = createRouter({
         },
         {
           path: 'articulos',
-          name: 'articulos',
-          component: Articulos
+          children: [
+            {
+              path: '',
+              name: 'articulos',
+              component: Articulos
+            },
+            {
+              path:':id',
+              name: 'paginaarticulo',
+              component: PagArticulo
+            }
+          ]
         },
       ]
     },

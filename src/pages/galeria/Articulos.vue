@@ -1,25 +1,30 @@
-<template>
-    <h1 class="text-6xl font-work-sans-black">Artículos</h1>
-     <div class="flex flex-col items-center p-4 gap-4">
-        <div class="w-[80%] h-80 p-4 flex border border-black shadow-2xl">
-            <img 
-            src="/public/imagenes/vaga_general_bn.jpg"
-            class="h-70 w-105"
-            />
-            <div class="ml-9 flex flex-col justify-center">
-                <h1 class="text-4xl font-work-sans-black">La lucha de las mujeres en el socialismo</h1>
-                <p class="text-xl font-bebas-neue">| ARTÍCULO | 02/11/2026 |</p>
-            </div>
-        </div>
+<script setup lang="ts">
+import { ref } from 'vue';
+import { ListaArtic, type tipoArticulo } from './dataArticulos';
+import { useRouter } from 'vue-router';
 
-        <div class="w-[80%] h-80 p-4 flex border border-black shadow-2xl">
+
+const listadeArtic = ref<tipoArticulo[]>(ListaArtic)
+const router = useRouter()
+</script>
+
+<template>
+     <div class="flex flex-col items-center p-4 gap-4">
+        <h1 class="text-6xl font-work-sans-black my-5">Artículos</h1>
+
+        <div 
+        class="w-[80%] h-80 p-4 flex"
+        v-for="articulo in listadeArtic"
+        key="articulo"
+        >
             <img 
-            src="/public/imagenes/vaga_general_bn.jpg"
-            class="h-70 w-105"
+            :src="`/public/imagenes/${articulo.imagen}`"
+            class="h-70 w-105 cursor-pointer"
+            @click="router.push(`/galeria/articulos/${articulo.id}`)"
             />
             <div class="ml-9 flex flex-col justify-center">
-                <h1 class="text-4xl font-work-sans-black">La lucha de las mujeres en el socialismo</h1>
-                <p class="text-xl font-bebas-neue">| ARTÍCULO | 02/11/2026 |</p>
+                <h1 class="text-4xl font-work-sans-black cursor-pointer hover:text-rojo-estampa transition-colors"  @click="router.push(`/galeria/articulos/${articulo.id}`)">{{ articulo.titulo }}</h1>
+                <p class="text-xl font-bebas-neue">| {{articulo.categoria}} | {{articulo.fecha}} |</p>
             </div>
         </div>
            
