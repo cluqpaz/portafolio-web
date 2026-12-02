@@ -9,8 +9,9 @@ const router = useRouter()
 </script>
 
 <template>
-     <div class="flex flex-col items-center p-4 gap-4">
-        <h1 class="text-6xl font-work-sans-black my-5">Artículos</h1>
+     <div class="flex flex-col items-center p-4 gap-2">
+        
+        <h1 class="w-[80%] p-4 text-6xl font-work-sans-black my-5 text-rojo">Artículos</h1>
 
         <div 
         class="w-[80%] h-80 p-4 flex"
