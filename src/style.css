@@ -18,11 +18,25 @@
   font-style: normal;
 }
 
+.font-work-sans-reg-it {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: italic;
+}
+
 .font-work-sans-bold {
   font-family: "Work Sans", sans-serif;
   font-optical-sizing: auto;
   font-weight: 700;
   font-style: normal;
+}
+
+.font-work-sans-bold-it {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: italic;
 }
 
 .font-work-sans-black {

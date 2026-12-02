@@ -46,7 +46,7 @@
         </div> 
     </div>
 
-    <div class="w-full bg-[url(/imagenes/contenedor.jpg)] bg-center flex flex-col justify-center py-20">
+    <div class="w-full bg-black flex flex-col justify-center py-20">
           <img class="w-[300px] md:w-[350px] self-center m-5" src="/logos/logo estampa roja color.png"/> 
           <h2 class="text-center text-2xl">Lee nuestro manifiesto.</h2>
           <h2 class="text-center text-2xl">¡Síguenos en redes!</h2>

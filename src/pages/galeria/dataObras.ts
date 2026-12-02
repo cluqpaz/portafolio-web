@@ -19,9 +19,9 @@ export const ListaObras : tipoObra[] = [
         id: 2,
         titulo: "Nuestro común objetivo",
         imagen: "nuestro_comun_objetivo.jpg",
-        descripcion: "",
+        descripcion: "Sabemos que los próximos años van a ser años de lucha y turbulencia. Sabemos que ahora somos pequeños, pero seremos grandes. Estamos dispersos, pero nos estamos organizando. Tenemos que asumir muchos retos, pero nos prepararemos.\n\nNo hay tiempo que perder, no daremos tregua a la reacción y sus representantes.\n\n¡Seremos la tumba de la reacción y el fascismo!",
         etiqueta: "Artes visuales",
-        fecha: "02/11/2026"
+        fecha: "30/11/2026"
     },{
         id: 3,
         titulo: "Gobierne quien gobierne",

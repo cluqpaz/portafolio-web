@@ -9,9 +9,9 @@ const listadeObras = ref<tipoObra[]>(ListaObras)
 </script>
 
 <template>
-    <div class="grid grid-cols-1 md:grid-cols-3 p-4 gap-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 p-4 gap-6 mx-7 lg:mx-14 lg:my-7">
         <div
-        class= "p-4 flex flex-col items-center gap-4 bg- border border-black"
+        class= "p-4 flex flex-col items-center gap-4 border-2 border-black"
         v-for="obra in listadeObras"
         key="obra"
         @click="router.push(`/galeria/obras/${obra.id}`)"

@@ -19,7 +19,7 @@ const obra = ref<tipoObra| undefined>(
         <div class="flex flex-col items-center w-3/5">
             <h1 class="font-bebas-neue text-6xl">{{obra.titulo}}</h1>
             <p class="text-2xl font-bebas-neue text-gray-500">{{ obra.etiqueta }} | {{obra.fecha}}</p>
-            <p class="font-work-sans text-xl whitespace-pre-line">{{obra.descripcion}}</p>
+            <p class="font-work-sans-regular text-xl whitespace-pre-line mt-5">{{obra.descripcion}}</p>
         </div>
     </div>
 </template>

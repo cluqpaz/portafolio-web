@@ -31,7 +31,7 @@ const router = useRouter()
 
             <DropdownMenu>
               <DropdownMenuTrigger :class="['p-1 cursor-pointer', route.path.startsWith('/galeria') ? 'bg-rojo-estampa text-black font-bold' : 'hover:font-bold']">
-              Galería
+              Galería +
               </DropdownMenuTrigger>
 
               <DropdownMenuContent class="bg-stone-900 text-rojo-estampa rounded-none">
