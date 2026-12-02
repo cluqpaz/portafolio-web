@@ -1,7 +1,6 @@
 <template>
     <h1 class="text-6xl font-work-sans-black">Artículos</h1>
      <div class="flex flex-col items-center p-4 gap-4">
-        
         <div class="w-[80%] h-80 p-4 flex border border-black shadow-2xl">
             <img 
             src="/public/imagenes/vaga_general_bn.jpg"

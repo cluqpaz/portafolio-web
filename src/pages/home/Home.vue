@@ -1,5 +1,8 @@
 <script setup lang="ts">
+import { Button } from '@/components/ui/button';
+import { useRouter } from 'vue-router';
 
+const router= useRouter()
 </script>
 
 <template> 
@@ -46,11 +49,56 @@
         </div> 
     </div>
 
-    <div class="w-full bg-black flex flex-col justify-center py-20">
+    <div class="w-full bg-black flex flex-col justify-center items-center gap-3 py-20 font-work-sans-bold">
           <img class="w-[300px] md:w-[350px] self-center m-5" src="/logos/logo estampa roja color.png"/> 
-          <h2 class="text-center text-2xl">Lee nuestro manifiesto.</h2>
-          <h2 class="text-center text-2xl">¡Síguenos en redes!</h2>
-          <h2 class="text-center text-2xl">¡Contáctanos!</h2>
+          <h2 class="text-center text-2xl">
+            Lee nuestro <RouterLink to="/manifiesto" class="underline hover:text-rojo-estampa">manifiesto</RouterLink>.
+          </h2>
+          <h2 class="text-center text-2xl">
+            Echa un vistazo a nuestras <RouterLink to="/galeria/obras" class="underline hover:text-rojo-estampa">obras</RouterLink> y <RouterLink to="/galeria/articulos" class="underline hover:text-rojo-estampa">artículos</RouterLink>.
+          </h2>
+          <h2 class="text-center text-2xl">
+            ¡Síguenos en redes!
+          </h2>
+            <div class="flex gap-2">
+              <a href="https://www.instagram.com/laestamparoja/" target="_blank">
+                <Button class="cursor-pointer bg-stone-700 hover:bg-rose-500 active:bg-rose-400 flex items-center">
+                  <img class="-m-1 h-6.75 invert" src="/icons/instagram-logo.svg"/>
+                  Instagram
+                </Button>
+              </a>
+
+              <a href="https://substack.com/@estamparoja" target="_blank">
+                <Button class="cursor-pointer bg-stone-700 hover:bg-orange-500 active:bg-orange-300 flex items-center">
+                  <img class="h-4.5 invert" src="/icons/substack logo.svg"/>
+                  Substack
+                </Button>
+              </a>
+
+              <a href="https://laestamparoja.bsky.social" target="_blank">
+                <Button class="cursor-pointer bg-stone-700 hover:bg-blue-600 active:bg-blue-300 flex items-center">
+                  <img class="h-5 invert" src="/icons/bluesky logo.svg"/>
+                  Bluesky
+                </Button>
+              </a>
+
+              <a href="https://medium.com/@estamparoja5" target="_blank">
+                <Button class="cursor-pointer bg-stone-700 hover:bg-gray-600 active:bg-gray-400 flex items-center">
+                  <img class="h-5 invert" src="/icons/medium logo.svg"/>
+                  Medium
+                </Button>
+              </a>
+          </div>
+          <iframe
+            class="rounded-xl border-2 border-white mt-3"
+            src="https://www.instagram.com/laestamparoja/embed"
+            width="400"
+            height="400"
+            frameborder="0"
+            scrolling="no"
+            loading="lazy"
+            title="Perfil de Instagram"
+          />
     </div>
       
     </div>

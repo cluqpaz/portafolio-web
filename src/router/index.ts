@@ -76,5 +76,12 @@ export const router = createRouter({
       path: '/:patchMatch(.*)',
       redirect: '/'
     }
-  ]
+  ],
+
+  scrollBehavior(to, from, savedPosition) {
+    if (savedPosition) {
+      return savedPosition
+    }
+    return { top: 0 }
+  },
 })
