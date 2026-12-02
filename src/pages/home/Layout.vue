@@ -21,7 +21,7 @@ const router = useRouter()
           src="/logos/logo estampa roja rojo.png"
           /> 
           <h1 class="hidden md:block text-2xl md:text-4xl text-rojo-estampa font-anton leading-6">
-            LA ESTAMPA ROJA
+            ESTAMPA ROJA
           </h1>
         </div>
         <div class="flex gap-4 text-rojo-estampa font-work-sans-regular">

@@ -11,7 +11,7 @@ const router= useRouter()
     <div class="w-full md:min-h-[500px] bg-rojo-estampa text-black flex justify-center py-20">
         <div class="max-w-[80%] md:max-w-200 lg:max-w-300">
           <p class="text-4xl font-work-sans-bold">Somos________________</p>
-          <h1 class="font-anton tracking-tight text-[120px] leading-28 my-5">LA ESTAMPA ROJA</h1>
+          <h1 class="font-anton tracking-tight text-[120px] leading-28 my-5">ESTAMPA ROJA</h1>
           <p>Una iniciativa colectiva que parte del entendimiento de que no existe, en realidad, el arte por el arte, ni arte que se desarrolle al margen de la política o sea independiente de ella.</p>
           <p>Que bajo el sistema opresor en el que vivimos la cultura sirve de herramienta ideológica, para reprimirnos y justificar el Estado burgués.</p>
         </div> 
